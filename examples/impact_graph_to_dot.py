@@ -22,6 +22,8 @@ across multiple runs, ...).
 import json
 import sys
 
+import utils.transport
+import utils.session
 # One fill color per node kind, chosen only for visual distinction --
 # pick whatever palette suits your own rendering.
 NODE_COLORS = {
